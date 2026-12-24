@@ -139,7 +139,7 @@ def autocorrelation(acf_raw: pd.DataFrame, acf_relative: pd.DataFrame):
 # ---------- Model charts ----------
 
 def importance(single: pd.DataFrame, grouped: pd.DataFrame):
-    fig, axes = plt.subplots(2, 1, figsize=(7.5, 5.2), sharex=True,
+    fig, axes = plt.subplots(2, 1, figsize=(8, 4.5), sharex=True,
                              height_ratios=[len(single), len(grouped) + 0.6])
     for ax, table, title in [(axes[0], single, "One input shuffled at a time"),
                              (axes[1], grouped, "Whole group shuffled together")]:
@@ -177,7 +177,7 @@ def error_breakdown(by_hour: pd.DataFrame, by_season: pd.DataFrame, by_weather: 
 
 
 def forecast_weeks(test: pd.DataFrame, prediction: str, weeks: dict):
-    fig, axes = plt.subplots(len(weeks), 1, figsize=(9, 2.7 * len(weeks)), sharey=True)
+    fig, axes = plt.subplots(len(weeks), 1, figsize=(9, 2.1 * len(weeks)), sharey=True)
     for ax, (title, start) in zip(axes, weeks.items()):
         calendar = pd.date_range(start, periods=7 * 24, freq="h")
         # Reindexing leaves a visible gap wherever the data has no row.
