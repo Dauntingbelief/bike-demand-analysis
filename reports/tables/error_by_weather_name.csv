@@ -1,0 +1,4 @@
+weather_name,hours,mean_demand,MAE,bias,MAE_pct_of_demand
+Clear,2818,270.224,45.8609,-7.56896,16.9715
+Mist/cloud,1268,235.106,46.3275,-4.98375,19.7049
+Rain/snow,290,180.331,79.4084,-27.3717,44.0348

@@ -1,0 +1,5 @@
+model,test_hours,mean_demand,bias,squared_error_from_worst_5pct
+Seasonal naive,4376,254.091,5.51508,57.7155
+Ridge regression,4376,254.091,-8.1322,51.6737
+Random forest,4376,254.091,-7.77757,52.5914
+Gradient boosting,4376,254.091,-21.7101,49.8893

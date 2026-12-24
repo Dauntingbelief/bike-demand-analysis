@@ -1,0 +1,4 @@
+change_from_week_before,days,mean_daily_MAE,days_in_worst_10
+under 10%,84,41.5237,1
+10-30%,60,46.5061,2
+over 30%,40,64.4675,7

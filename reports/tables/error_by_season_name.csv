@@ -1,0 +1,4 @@
+season_name,hours,mean_demand,MAE,bias,MAE_pct_of_demand
+Autumn,2098,245.699,48.4387,-12.8823,19.7147
+Summer,2016,285.624,47.6196,-8.82007,16.6722
+Winter,262,78.6565,51.0767,35.1978,64.9365

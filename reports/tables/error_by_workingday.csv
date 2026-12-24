@@ -1,0 +1,3 @@
+workingday,hours,mean_demand,MAE,bias,MAE_pct_of_demand
+0,1415,233.11,55.1284,-3.6074,23.6491
+1,2961,264.117,44.9176,-10.2945,17.0067

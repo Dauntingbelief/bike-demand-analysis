@@ -1,0 +1,10 @@
+model,input,mae_increase,sd
+Ridge regression,All past demand,140.4,1.58837
+Ridge regression,All calendar,17.7748,0.376114
+Ridge regression,All weather,15.6848,0.598152
+Random forest,All past demand,167.935,1.92511
+Random forest,All weather,11.4066,0.429373
+Random forest,All calendar,7.00104,0.154585
+Gradient boosting,All past demand,136.773,1.70583
+Gradient boosting,All calendar,22.9158,0.57682
+Gradient boosting,All weather,20.6336,0.430112

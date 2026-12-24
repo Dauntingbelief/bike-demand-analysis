@@ -1,0 +1,5 @@
+version,MAE,RMSE,R2
+All features,40.6847,62.8427,0.859774
+Weather from 24 h earlier,51.632,77.5872,0.786253
+No weather,52.5844,79.0156,0.77831
+No past demand,73.8909,107.91,0.586528

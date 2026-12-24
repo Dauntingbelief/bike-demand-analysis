@@ -1,0 +1,4 @@
+model,extra_MAE,ci_low,ci_high
+Seasonal naive,16.0983,10.197,22.5921
+Random forest,-2.86262,-4.1626,-1.60308
+Gradient boosting,-1.44519,-4.28529,1.31427

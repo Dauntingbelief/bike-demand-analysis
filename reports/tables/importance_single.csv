@@ -1,0 +1,34 @@
+model,input,mae_increase,sd
+Ridge regression,Demand on last similar day,63.7044,0.741871
+Ridge regression,Demand 168 h ago,49.0459,0.663467
+Ridge regression,Hour of day,16.5472,0.292524
+Ridge regression,Temperature,7.20996,0.340503
+Ridge regression,Weather type,5.46752,0.385069
+Ridge regression,Working day / holiday,4.93912,0.216529
+Ridge regression,Demand 24 h ago,4.28102,0.184744
+Ridge regression,Humidity,2.37678,0.148317
+Ridge regression,Time of year,2.1037,0.250113
+Ridge regression,Mean demand over a week,0.312047,0.0773354
+Ridge regression,Wind speed,0.224026,0.0676872
+Random forest,Demand on last similar day,83.7302,1.00493
+Random forest,Demand 168 h ago,64.4072,0.619083
+Random forest,Hour of day,5.02807,0.145345
+Random forest,Weather type,4.37661,0.284444
+Random forest,Demand 24 h ago,3.90194,0.0664679
+Random forest,Humidity,3.1432,0.214319
+Random forest,Temperature,3.02295,0.165184
+Random forest,Working day / holiday,1.78867,0.114781
+Random forest,Time of year,0.361861,0.0529512
+Random forest,Wind speed,0.189548,0.0261484
+Random forest,Mean demand over a week,0.16952,0.055686
+Gradient boosting,Demand on last similar day,74.869,1.10018
+Gradient boosting,Demand 168 h ago,51.4277,0.595168
+Gradient boosting,Hour of day,19.134,0.525298
+Gradient boosting,Temperature,8.81812,0.273884
+Gradient boosting,Humidity,8.18366,0.430254
+Gradient boosting,Working day / holiday,6.65909,0.318297
+Gradient boosting,Weather type,3.65218,0.247462
+Gradient boosting,Time of year,1.33991,0.245237
+Gradient boosting,Mean demand over a week,0.782561,0.191835
+Gradient boosting,Demand 24 h ago,0.741693,0.136687
+Gradient boosting,Wind speed,0.442701,0.0823306

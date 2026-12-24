@@ -1,0 +1,4 @@
+model,settings_tried,chosen_settings
+Ridge regression,5,{'ridge__alpha': 100}
+Random forest,9,"{'max_features': 0.66, 'min_samples_leaf': 5}"
+Gradient boosting,16,"{'learning_rate': 0.1, 'loss': 'squared_error', 'max_leaf_nodes': 15, 'min_samples_leaf': 20}"
