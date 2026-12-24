@@ -1,0 +1,17 @@
+check,value
+Rows in raw file,17379
+Missing cells,0
+Duplicate timestamps,0
+Rows where casual + registered != cnt,0
+Weekday label disagrees with date,0
+Working-day flag inconsistent,0
+Normalised weather values outside 0-1,0
+Minimum hourly count,1
+Hours in full calendar,17544
+Hours with no row,165
+Missing hours between 02:00 and 05:59,98
+Missing hours on 5 worst days,72
+Rows with humidity = 0,22
+Rows with stuck feels-like temperature (2012-08-17),24
+Rows with wind speed = 0,2180
+Rows with heavy rain/snow (code 4),3

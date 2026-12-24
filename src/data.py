@@ -91,9 +91,13 @@ def clean(raw: pd.DataFrame) -> pd.DataFrame:
         "season", "season_name", "weather", "weather_name",
         "temp_c", "feels_c", "humidity", "wind_kmh", "casual", "registered", "cnt",
     ]
-    return df[columns].rename(columns={
-        "dteday": "date", "yr": "year", "mnth": "month", "hr": "hour",
-    }).assign(year=lambda d: d["year"] + 2011).round(4)
+    tidy = df[columns].rename(
+        columns={"dteday": "date", "yr": "year", "mnth": "month", "hr": "hour"}
+    )
+    tidy["year"] += 2011
+    weather_columns = ["temp_c", "feels_c", "humidity", "wind_kmh"]
+    tidy[weather_columns] = tidy[weather_columns].round(2)
+    return tidy
 
 
 def load_clean() -> pd.DataFrame:

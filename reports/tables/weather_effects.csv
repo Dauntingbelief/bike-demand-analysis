@@ -1,0 +1,4 @@
+weather,hours,mean_relative_demand,ci_low,ci_high,change_vs_clear_pct,change_ci_low_pct,change_ci_high_pct,rank_biserial_vs_clear
+Clear,11413,1.05006,1.02621,1.07444,0,0,0,0
+Mist/cloud,4544,0.993933,0.96002,1.02686,-5.34535,-8.15612,-2.49488,-0.116885
+Rain/snow,1422,0.617584,0.572765,0.661004,-41.186,-45.5408,-36.9598,-0.659615

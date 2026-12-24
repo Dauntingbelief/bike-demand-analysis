@@ -1,0 +1,3 @@
+user_type,share_of_rentals_pct,daily_mean_working,daily_mean_non_working,peak_hour_working,peak_hour_non_working,spearman_with_daily_temp
+casual,18.8302,606.57,1371.13,17,14,0.667399
+registered,81.1698,3978.25,2959.03,17,12,0.531241

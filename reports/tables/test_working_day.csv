@@ -1,0 +1,4 @@
+users,weeks,change_on_working_days_pct,ci_low_pct,ci_high_pct,matched_rank_biserial,p_wilcoxon,p_holm,shapiro_p,skewness,lag1_autocorrelation,p_naive_hourly
+all,104,6.89347,0.427829,12.0451,0.183516,0.104238,0.104238,3.62637e-06,1.30742,0.0876442,0.00555847
+registered,104,34.2907,28.7172,38.765,0.96044,1.85325e-17,3.7065e-17,1.3692e-07,1.6359,-0.070306,6.25989e-28
+casual,104,-56.3719,-60.148,-53.5631,-0.979487,4.27338e-18,1.28201e-17,0.0538823,0.458884,-0.111456,5.63039e-120
