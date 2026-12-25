@@ -79,3 +79,7 @@ Add `--no-docs` to `run_all.py` to skip the notebook and PDF.
 ## Data and licence
 
 Fanaee-T, H. (2013). *Bike Sharing* [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5W894. Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). `data/processed/` contains a modified version, and the changes are described in section 2 of the report.
+
+## Acknowledgement
+
+Built with assistance from [Claude Code](https://claude.com/claude-code).
